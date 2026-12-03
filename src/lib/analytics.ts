@@ -1,12 +1,14 @@
 import { privacy } from '@/content/privacy';
+import { solutionAnalyticsPages } from '@/content/solutions/analytics-pages';
 
 export const consentKey = 'aa.analytics.consent.v1';
 const dedupeKey = 'aa.analytics.events.v1';
 const armedKey = 'aa.analytics.pending.v1';
 const attributionKey = 'aa.analytics.publication-origin.v1';
 export const publicPages: Record<string, string> = {
+  ...solutionAnalyticsPages,
   '/': 'The Augmented Architect', '/ai-solutions': 'AI Solutions', '/salesforce': 'Salesforce Modernization',
-  '/custom-applications': 'Custom Business Applications', '/about': 'About', '/contact': 'Contact', '/book': 'Book a Consultation',
+  '/custom-applications': 'Custom Business Applications', '/about': 'About', '/book': 'Book a Consultation',
   '/how-we-work':'How We Work With You', '/insights':'Insights',
   '/our-approach': 'Our Approach', '/our-approach/philosophy': 'Our Philosophy',
   '/our-approach/ai-architecture': 'AI & Architecture', '/our-approach/salesforce': 'Our Approach to Salesforce', '/privacy': privacy.title,

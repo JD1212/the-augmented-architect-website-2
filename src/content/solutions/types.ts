@@ -1,0 +1,32 @@
+export type ContentSection = { title: string; text: string };
+export type SolutionFaq = { question: string; answer: string };
+export type Industry = {
+  slug: string;
+  name: string;
+  title: string;
+  description: string;
+  intro: string;
+  problem: ContentSection;
+  platforms: string[];
+  platformContext: string;
+  opportunities: ContentSection[];
+  applications: ContentSection;
+  questions: string[];
+  reporting: ContentSection;
+  expertise: string;
+  faqs: SolutionFaq[];
+};
+export type Platform = {
+  slug: string;
+  name: string;
+  title: string;
+  description: string;
+  overview: string;
+  problem: ContentSection;
+  opportunities: ContentSection[];
+  applications: ContentSection;
+  reporting: ContentSection;
+  ai: ContentSection;
+  industries: string[];
+  documentation: { label: string; href: string; note: string };
+};

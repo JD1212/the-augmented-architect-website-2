@@ -9,14 +9,14 @@ type SiteContent = {
   services: { title: string; description: string; href: string; icon: IconName }[];
   value: { title: string; emphasis: string; description: string; outcomes: { label: string; icon: IconName }[] };
   showcase: { title: string; description: string };
-  pages: Record<'ai-solutions' | 'salesforce' | 'about' | 'contact' | 'book', DetailPage>;
-  seo: Record<'home' | 'ai-solutions' | 'salesforce' | 'about' | 'contact' | 'book', { title: string; description: string }>;
+  pages: Record<'ai-solutions' | 'salesforce' | 'about' | 'book', DetailPage>;
+  seo: Record<'home' | 'ai-solutions' | 'salesforce' | 'about' | 'book', { title: string; description: string }>;
 };
 export const site: SiteContent = {
   name: 'The Augmented Architect', brandLines: ['THE AUGMENTED', 'ARCHITECT'], monogram: 'AA',
   // Canonical public origin for metadata, sitemap, and robots.
   url: 'https://theaugmentedarchitect.com',
-  navigation: [{ label: 'AI Solutions', href: '/ai-solutions' }, { label: 'Salesforce', href: '/salesforce' }, { label: 'Custom Business Applications', href: '/custom-applications' }, { label: 'Our Approach', href: '/our-approach' }, { label: 'How We Work', href: '/how-we-work' }, { label: 'Insights', href: '/insights' }, { label: 'About', href: '/about' }, { label: 'Contact', href: '/contact' }],
+  navigation: [{ label: 'AI Solutions', href: '/ai-solutions' }, { label: 'Salesforce', href: '/salesforce' }, { label: 'Custom Business Applications', href: '/custom-applications' }, { label: 'Our Approach', href: '/our-approach' }, { label: 'How We Work', href: '/how-we-work' }, { label: 'Insights', href: '/insights' }, { label: 'About', href: '/about' }],
   consultation: { label: 'Book a Consultation', href: '/book' },
   signIn: { label: 'Company Login', href: 'https://augarch-marketing-intelligence.vercel.app/login' },
   accessibility: { skip: 'Skip to content', navigation: 'Main navigation', menu: 'Menu', home: 'The Augmented Architect home' },
@@ -37,7 +37,6 @@ export const site: SiteContent = {
     'ai-solutions': { title: 'Connected Business Systems', description: 'Build the foundation for AI-ready growth with integrations, workflows, and a unified customer context.', notice: 'These are illustrative design previews. A live product demo is not yet available.' },
     salesforce: { title: 'Salesforce Modernization', description: "Clean up messy orgs, simplify flows and triggers, and prepare Salesforce for AI and what's next." },
     about: { title: 'About The Augmented Architect', description: 'We help organizations design and deliver practical, scalable solutions that connect people, data, and AI—so you can operate more efficiently, serve customers better, and grow with confidence.' },
-    contact: { title: 'Contact', description: 'We build connected business systems, intelligent agents, and modern Salesforce foundations that help your team move faster, work smarter, and create lasting value.', notice: 'Contact details will be added here. This initial website does not yet accept inquiries.' },
     book: { title: 'Book a Consultation', description: 'Turn technology into measurable business value.', notice: 'Use Book Consultation to choose an available time and explicitly confirm a free 30-minute video consultation. The booking interface provides the confirmed appointment and Google Meet details.' },
   },
   seo: {
@@ -45,7 +44,6 @@ export const site: SiteContent = {
     'ai-solutions': { title: 'AI Solutions', description: 'Build the foundation for AI-ready growth with connected business systems, integrations, and workflows.' },
     salesforce: { title: 'Salesforce Architecture Assessment & Modernization', description: 'Assess, clean up, and modernize Salesforce automation with hands-on architecture expertise, AI-assisted development, and proprietary managed tools. Start with one object.' },
     about: { title: 'About The Augmented Architect', description: 'An independent consultancy led by JD Burkholder, connecting business systems, modernizing Salesforce, and helping smaller and mid-sized companies adopt practical AI.' },
-    contact: { title: 'Contact', description: 'Contact information for The Augmented Architect. Inquiry setup is coming soon.' },
     book: { title: 'Book a Consultation', description: 'Book a free 30-minute video consultation with The Augmented Architect. Choose an available appointment and receive Google Meet details after confirmation.' },
   },
 };
